@@ -1,5 +1,6 @@
 # Simplebiz
 
+### About
 Simplebiz is a comprehensive business management application that provides a range of features to help businesses manage their sales, invoicing, products, payments, and customer data. It is designed to be used mostly by businesses, but any range of businesses can adopt it as well.
 
 ### Key Features
