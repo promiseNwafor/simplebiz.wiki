@@ -1,4 +1,3 @@
-# Dashboard Page
 
 The Dashboard Page is the main page of the dashboard section of the application. It provides an overview of the sales data and other relevant information.
 
